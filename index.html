@@ -3,228 +3,176 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sapora Inc. - Apps</title>
-    <meta name="description" content="Discover our latest apps on the Google Play Store">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <title>Sapora Inc. - Discover Our Latest Apps</title>
+    <meta name="description" content="Discover professional, high-quality Android apps published by Sapora Inc. on the Google Play Store.">
+    <meta property="og:title" content="Sapora Inc. - Android Apps">
+    <meta property="og:description" content="Discover professional, high-quality Android apps published by Sapora Inc.">
+    <meta property="og:type" content="website">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/modern-styles.css">
+    <!-- JSON-LD for Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Sapora Inc.",
+      "url": "https://sapora-inc.github.io/"
+    }
+    </script>
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-EWQP3BYBPR"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-EWQP3BYBPR'); // Replace with your measurement ID
+    </script>
+    
 </head>
 <body>
-    <div class="glass-background"></div>
     <main class="container">
         <header class="site-header">
             <h1>Sapora Inc.</h1>
-            <p>Discover our latest apps on the Google Play Store</p>
+            <p>Discover our latest applications on the Google Play Store</p>
         </header>
+        
         <section class="app-grid">
             
-        <div class="app-card" onclick="openModal('modal-0')">
-            <img class="app-icon" src="https://play-lh.googleusercontent.com/P-K2fIldGY9e2MqwDm8ohf8UwMuPyyirO3Bib-ooLDPTBsfPxl4Lhac8UYDyDBJK_6Sl5DMObK-2esZqiVZBLQ" alt="Komorebi:- Habit Tracker App icon">
-            <div class="app-info">
-                <h3 class="app-title">Komorebi:- Habit Tracker App</h3>
-                <span class="view-btn">View Details</span>
+        <article class="widget-card" onclick="window.location.href='apps/komorebi-habit-tracker-goal.html'">
+            <div class="widget-cover">
+                <img src="https://play-lh.googleusercontent.com/zYlo08qad7Y7yPfyD5vIc22H5N9DqQVc2MUsJo6vkKAWRFDEd8wFFxDyIK7uVxqist5bu_juHn0msSUsHe7tyw" alt="Komorebi: Habit Tracker & Goal cover" loading="lazy">
+                <span class="widget-badge">Productivity</span>
             </div>
-        </div>
-
-        <div id="modal-0" class="modal" onclick="closeModal(event, 'modal-0')">
-            <div class="modal-content" onclick="event.stopPropagation()">
-                <span class="close-btn" onclick="closeModal(event, 'modal-0', true)">&times;</span>
-                <div class="modal-header">
-                    <img class="modal-icon" src="https://play-lh.googleusercontent.com/P-K2fIldGY9e2MqwDm8ohf8UwMuPyyirO3Bib-ooLDPTBsfPxl4Lhac8UYDyDBJK_6Sl5DMObK-2esZqiVZBLQ" alt="Komorebi:- Habit Tracker App icon">
-                    <div class="modal-title-group">
-                        <h2>Komorebi:- Habit Tracker App</h2>
-                        <a class="install-link" href="https://play.google.com/store/apps/details?id=com.sapora.apps.komorebi&hl=en&gl=us" target="_blank" rel="noopener noreferrer">Install from Play Store</a>
-                    </div>
+            <div class="widget-content">
+                <div class="widget-title-row">
+                    <h3 class="widget-title">Komorebi: Habit Tracker & Goal</h3>
+                    <span class="widget-arrow">↗</span>
                 </div>
-                <div class="modal-screenshots">
-                    <img loading="lazy" src="https://play-lh.googleusercontent.com/kivuFSn8yizShbKyCpC0S65D6PV8TLJeu4lWub-nlZVBphn2TvpEXFIfe8n7xM8zBioG33an0V7io1VEl-jGSKs" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/-YOtBKH_k2EB_IH4-3x1VGWQ0_5xeAVcRbiLd_ebciV1XuhwXxYyIegNfhTf_uRrrmBejYe5TI0J83x32Sp8eg" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/GH3SGBUKXYv_uM4_anuBCFLCHIyjOoZ1ZQV93msv-PZYgDq3D0faa5RX5uWHV7njj0faTlmfnknLdeWhDXa8ig" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/AycKVxnplNHO-KRQXXotDmOYn5xp3pJBARyhVJ3iiPmWgvgb0x9H3pzgDaPm5YQHM8SeIJmuz5Fklrl3nETcvA" class="modal-screenshot" alt="screenshot">
-                </div>
-                <div class="modal-description">
-                    Master your habits. Organize your life. Achieve your goals with Komorebi.<br><br>Komorebi is the ultimate habit tracker and daily routine planner designed to help you build consistency and take control of your day. Whether you want to start a **fitness habit**, improve your productivity, or manage a complex **daily schedule**, Komorebi provides the tools and **analytics** you need to succeed.<br><br>**WHY CHOOSE KOMOREBI FOR YOUR DAILY ROUTINE?**<br>Most people fail at their goals because they lack a structured system. Komorebi turns your ambitions into a manageable **daily checklist**. By combining a minimalist **routine builder** with a powerful **habit streak tracker**, we’ve created an environment where **self-discipline** becomes second nature.<br><br>**A POWERFUL HABIT TRACKER &amp; DAILY PLANNER**<br>Our app isn’t just a simple to-do list. It’s a comprehensive **habit manager** that allows you to:<br>* **Create Unlimited Habits:** Track everything from drinking water to learning a new language.<br>* **Build Daily Routines:** Organize your morning, afternoon, and evening with a custom **routine planner**.<br>* **Categorize Your Life:** Group your habits into categories like Health, Work, Mindfulness, and Personal Growth.<br>* **Smart Reminders:** Never forget a task again with personalized **habit notifications** and alerts.<br><br>**DATA-DRIVEN HABIT ANALYTICS**<br>Consistency is key to **habit formation**. Komorebi helps you stay motivated by visualizing your progress through high-level **habit analytics**:<br>* **Streak Tracking:** See your current and longest streaks to stay motivated every day.<br>* **Completion Rates:** Understand your performance with detailed percentages and charts.<br>* **Historical Progress Grids:** View your entire journey through a clean, intuitive **habit calendar**.<br>* **Achievement Stats:** Total habits completed, lifetime streaks, and consistency scores.<br><br>**DESIGNED FOR PRODUCTIVITY AND FOCUS**<br>We believe your **productivity app** should be as beautiful as it is functional. Featuring a modern, soft **neumorphic design**, Komorebi offers a distraction-free interface. No cluttered menus—just you and your goals.<br><br>**WHO IS KOMOREBI FOR?**<br>If you are looking for any of the following, Komorebi is the perfect fit:<br>* **Goal Tracker:** Set long-term goals and break them down into daily habits.<br>* **Routine Timer:** Manage your morning rituals and evening wind-downs.<br>* **Discipline Builder:** Use streaks to stay accountable and build mental toughness.<br>* **Life Organizer:** Keep track of chores, work tasks, and self-care in one place.<br>* **ADHD Planner:** A simplified, visual way to stay on track and reduce cognitive load.<br><br>**FEATURES AT A GLANCE:**<br>* **Simple Habit Logging:** One-tap habit completion.<br>* **Custom Icons &amp; Colors:** Personalize your routine for better organization.<br>* **Progress Insights:** Learn when you are most productive and where you can improve.<br>* **Goal Setting:** Define what success looks like for every single habit.<br>* **Privacy First:** Your data stays on your device.<br><br>**RECLAIM YOUR DAY**<br>Don&#39;t let your time slip away. Use Komorebi as your **daily schedule planner** to ensure every hour counts. From **meditation habits** to **gym routines**, our tracker is flexible enough to handle any lifestyle. <br><br>**STAY CONSISTENT, STAY MOTIVATED**<br>The secret to success is found in your **daily routine**. By using a **streak tracker**, you tap into the psychological &quot;don&#39;t break the chain&quot; effect. Watch your progress grow and transform your identity one habit at a time.<br><br>**SEARCHING FOR A BETTER WAY TO LIVE?**<br>Stop jumping between a **to-do list**, a **calendar**, and a **habit app**. Komorebi combines the best of **productivity tools** into one seamless experience. It’s more than a tracker; it’s your partner in **personal growth**.<br><br>**DOWNLOAD KOMOREBI TODAY**
+                <p class="widget-subtitle">Sapora Inc. • Android</p>
+                <p class="widget-description">Build daily habits &amp; routines with streaks, reminders &amp; progress trackin...</p>
+                <div class="widget-tags">
+                    <span class="widget-tag">App</span>
+                    <span class="widget-tag">Free</span>
                 </div>
             </div>
-        </div>
+        </article>
         
-        <div class="app-card" onclick="openModal('modal-1')">
-            <img class="app-icon" src="https://play-lh.googleusercontent.com/TcrvWMQnV5cJA1Ck5E2p_ddJSLICaV99n3XIOTYz-b1Y7o5-kJF1XFmGCd2LKkHzigUF3LZmIDi3qUwk5GC_ZRY" alt="WriteFlow: Focused Writing App icon">
-            <div class="app-info">
-                <h3 class="app-title">WriteFlow: Focused Writing App</h3>
-                <span class="view-btn">View Details</span>
+        <article class="widget-card" onclick="window.location.href='apps/writeflow-focused-writing-app.html'">
+            <div class="widget-cover">
+                <img src="https://play-lh.googleusercontent.com/kkcQXuARIX0kRIRsBKyHdER2VVDXcasHdNUmclPmgWXpvFT5chV2HJROm3nQlXnH7YRS759u3B-Wt3SOwzu2" alt="WriteFlow: Focused Writing App cover" loading="lazy">
+                <span class="widget-badge">Tools</span>
             </div>
-        </div>
-
-        <div id="modal-1" class="modal" onclick="closeModal(event, 'modal-1')">
-            <div class="modal-content" onclick="event.stopPropagation()">
-                <span class="close-btn" onclick="closeModal(event, 'modal-1', true)">&times;</span>
-                <div class="modal-header">
-                    <img class="modal-icon" src="https://play-lh.googleusercontent.com/TcrvWMQnV5cJA1Ck5E2p_ddJSLICaV99n3XIOTYz-b1Y7o5-kJF1XFmGCd2LKkHzigUF3LZmIDi3qUwk5GC_ZRY" alt="WriteFlow: Focused Writing App icon">
-                    <div class="modal-title-group">
-                        <h2>WriteFlow: Focused Writing App</h2>
-                        <a class="install-link" href="https://play.google.com/store/apps/details?id=com.sapora.apps.writer&hl=en&gl=us" target="_blank" rel="noopener noreferrer">Install from Play Store</a>
-                    </div>
+            <div class="widget-content">
+                <div class="widget-title-row">
+                    <h3 class="widget-title">WriteFlow: Focused Writing App</h3>
+                    <span class="widget-arrow">↗</span>
                 </div>
-                <div class="modal-screenshots">
-                    <img loading="lazy" src="https://play-lh.googleusercontent.com/dCk0vhxkayW4ScE1xusC0jXEeI8LYu3d0uxPfEttR1BclHmAoF6DlNEkQ7ISWgTORanIhRSrusauuUwnUHGdC5M" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/aKkC_P3OnGIRxeYhPULLf4FGF1ygTCjZPXtN9a618LqmZT8st4XL20nmlFjW4P1wT08gfODVEPqzccH0JLLbY1Q" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/t8ugF5fkoM3CcKV4IATU2rwBzVXUnvH68M40ft14oEpCLqI4B6W8rG3NE9Xr4w9l6qkCTQan0ff4euy0BERc" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/XOslhu63dZE9v-wA306GwejXh8YuduOwGfNi_l2vy0ySocG0tTD2CZdIiDaCxmQZfXNajeTj__Cmpmodmna2WQ" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/Z6XsrfdKSIoDBkN5sLHZJna1y6fLq8_vNlhxNKPQlG6cZ1jCdAnX7vZHSqFdMVEx_TLVlTa-mFFWeor9-FQJEQ" class="modal-screenshot" alt="screenshot">
-                </div>
-                <div class="modal-description">
-                    WriteFlow: The Fitness Tracker for Your Writing Journey <br>Turn your writing goals into a daily habit. Whether you are drafting your first novel, crushing a dissertation, or journaling for clarity, WriteFlow (formerly SWriter) is the distraction-free, offline-first workspace designed to get your words moving.<br><br>Most writing apps are just digital paper. WriteFlow is a performance coach for your creativity. We’ve combined a high-performance rich-text editor with the addictive &quot;streak&quot; mechanics of fitness apps to help you stay disciplined, focused, and prolific.<br><br>🧠 WHY WRITEFLOW?<br>In a world of constant notifications, focus is your greatest asset. WriteFlow is built on the &quot;Flow State&quot; philosophy—minimizing friction so the distance between your thought and the page is zero.<br><br>Offline-First &amp; Private: Your data stays on your device. No forced cloud logins, no privacy leaks—just pure, local storage that gives you total ownership of your intellectual property.<br><br>The Fitness Tracker Approach: Why do people close their rings on an Apple Watch but struggle to finish a chapter? We’ve integrated Writing Heatmaps and Daily Streaks to turn your word count into a visual achievement.<br><br>✨ CORE FEATURES FOR SERIOUS WRITERS<br>1. Professional Drafting Suite 🖋️<br>Quill-Powered Rich Text: Beautifully formatted documents with full control over font families, headings, and alignments.<br><br>Elegant Typography: Experience a premium writing canvas featuring Crimson Pro for the text and Inter for a clean, modern UI.<br><br>Hierarchical Organization: Don&#39;t get lost in a sea of files. Use nested folders and subfolders to organize chapters, research notes, and world-building snippets.<br><br>2. The Focus Engine ⏱️<br>Integrated Pomodoro Timer: Seamlessly toggle between 25-minute &quot;Sprints&quot; and 5-minute breaks directly from the app bar.<br><br>True Focus Mode: Strip away the noise. Enter a fullscreen immersive environment that hides system status bars and toolbars. It’s just you and the blinking cursor.<br><br>Find &amp; Replace: Powerful manuscript tools to swap names or fix recurring typos across your entire document instantly.<br><br>3. Writing Analytics &amp; Heatmaps 📊<br>GitHub-Style Heatmaps: Visualize your productivity with a color-coded contribution graph. See your progress over the last year at a glance.<br><br>Daily Streaks: Build a &quot;Don&#39;t Break the Chain&quot; habit. Watch your streak grow as you hit your daily word count goals.<br><br>Session Tracking: Know exactly when you’re most productive. Are you a morning lark or a late-night scribe? Our data tells you.<br><br>4. Custom Aesthetic Themes 🎨<br>Writing is an atmospheric experience. Choose the vibe that fits your mood:<br><br>Pure White: For a clean, clinical start.<br><br>Paper &amp; Sepia: For that classic, tactile novelist feel.<br><br>Dark &amp; OLED Black: Perfect for late-night sessions while saving battery life.<br><br>💎 UNLOCK YOUR FULL POTENTIAL (PREMIUM)<br>While WriteFlow offers a robust free experience, WriteFlow Pro is designed for the power user who demands an elite environment.<br><br>Unlimited Focus Mode: Remove the 10-minute daily limit and stay in the zone for hours.<br><br>Advanced Exporting: Convert your manuscripts to PDF or Text without character or page limits.<br><br>Zero Distractions: Complete removal of banner ads for a 100% clean interface.<br><br>Exclusive Themes: Access premium visual styles like OLED High-Contrast and Vintage Sepia.<br><br>WHO IS WRITEFLOW FOR?<br>Novelists &amp; Authors: Organize complex plots and track daily chapter progress.<br><br>Students: Stay focused on long-form essays with the built-in Pomodoro timer.<br><br>Journalers: Create a private, beautiful space for daily reflection.<br><br>Screenwriters &amp; Bloggers: Draft on the go with a lightweight, responsive Flutter-built interface.<br><br>Stop &quot;trying&quot; to write and start flowing. Whether you’re writing 50 words or 50,000, WriteFlow tracks every step of the journey.<br><br>Download WriteFlow today and build your writing streak!
+                <p class="widget-subtitle">Sapora Inc. • Android</p>
+                <p class="widget-description">Minimal writing app with pomodoro clock and clean editor with distractionfree UI...</p>
+                <div class="widget-tags">
+                    <span class="widget-tag">App</span>
+                    <span class="widget-tag">Free</span>
                 </div>
             </div>
-        </div>
+        </article>
         
-        <div class="app-card" onclick="openModal('modal-2')">
-            <img class="app-icon" src="https://play-lh.googleusercontent.com/b3rxYX8XrG0mc9H6VjtmJI7xxxkUIvtUECUMk09ZSodJgKX-baE0PCJlwVSjgvSWng" alt="File Chameleon: Images to PDF icon">
-            <div class="app-info">
-                <h3 class="app-title">File Chameleon: Images to PDF</h3>
-                <span class="view-btn">View Details</span>
+        <article class="widget-card" onclick="window.location.href='apps/file-chameleon-images-to-pdf.html'">
+            <div class="widget-cover">
+                <img src="https://play-lh.googleusercontent.com/5IHavJdG_xV7tLeHoPr5_kjYeIQH64v4hXLfMaBE3OvqzB5oI_TUnvt_6OF8g8-BnVEJOdOONOkiNHHM5s6b" alt="File Chameleon: Images to PDF cover" loading="lazy">
+                <span class="widget-badge">Tools</span>
             </div>
-        </div>
-
-        <div id="modal-2" class="modal" onclick="closeModal(event, 'modal-2')">
-            <div class="modal-content" onclick="event.stopPropagation()">
-                <span class="close-btn" onclick="closeModal(event, 'modal-2', true)">&times;</span>
-                <div class="modal-header">
-                    <img class="modal-icon" src="https://play-lh.googleusercontent.com/b3rxYX8XrG0mc9H6VjtmJI7xxxkUIvtUECUMk09ZSodJgKX-baE0PCJlwVSjgvSWng" alt="File Chameleon: Images to PDF icon">
-                    <div class="modal-title-group">
-                        <h2>File Chameleon: Images to PDF</h2>
-                        <a class="install-link" href="https://play.google.com/store/apps/details?id=com.file.converter.file.chameleon.sapora&hl=en&gl=us" target="_blank" rel="noopener noreferrer">Install from Play Store</a>
-                    </div>
+            <div class="widget-content">
+                <div class="widget-title-row">
+                    <h3 class="widget-title">File Chameleon: Images to PDF</h3>
+                    <span class="widget-arrow">↗</span>
                 </div>
-                <div class="modal-screenshots">
-                    <img loading="lazy" src="https://play-lh.googleusercontent.com/kvgScpjVqk4nqBARmM4XoPX5Vtul5TdQLK-emUuopeiV5Zoic8pVO3K0Ao-Z-U0quhYi" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/Rmlgg12VJfUdV_T48mT72R5laRB7T9YIkSfH9BEdtIdOysXTz_H_4--MUg3yu6L1aV_-" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/wQReb-B8SEU-k4v1dselKJTBJLTDZ1ocqN_XB0UfjWzNq9BhdbjnukOtE4BL6X2gx2-b" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/fjY--pJ4sJfQ1nxA8r1negmcp3mTRqcVmA7XYYZVXdSlLJuvhj9ocU15f5lC2CzaLqw" class="modal-screenshot" alt="screenshot">
-                </div>
-                <div class="modal-description">
-                    File Chameleon is an Android app that provides a range of powerful features for converting images to PDFs and managing your files. This app is designed to streamline the conversion process, making it easy to convert a variety of image formats to PDFs with just a few taps. Here&#39;s a closer look at some of the key features that make File Chameleon a must-have app for anyone looking for a reliable and efficient image to PDF converter.<br><br>Image to PDF Conversion:<br>File Chameleon makes it easy to convert a wide range of image formats to PDFs, including popular formats such as JPG, PNG, BMP, GIF, and TIFF. The app uses advanced algorithms to ensure that the conversion process is fast and accurate, producing high-quality PDF files that retain the original image&#39;s resolution and clarity.<br><br>File Operations:<br>With File Chameleon, you can easily manage your converted files. The app allows you to perform file operations such as deleting files within the app, making it easy to keep your files organized and remove any unnecessary files.<br><br>History Feature:<br>The app includes a history feature that allows you to access previously converted files. This feature makes it easy to find and reuse files that you have converted in the past, saving you time and effort.<br><br>Share PDFs:<br>File Chameleon makes it easy to share generated PDFs with others. You can easily share files via email, messaging apps, or social media, allowing you to quickly and easily share your files with others.<br><br>PDF Viewer:<br>The app also includes a built-in PDF viewer, making it easy to view PDF files that you have generated within the app. The viewer is fast and responsive, allowing you to quickly scroll through your PDFs and zoom in and out as needed.<br><br>image to pdf image to pdf in kb image to pdf in low kb image to pdf converter image to pdf free image to pdf converter 100 kb image to pdf less mb file converter file converter for android file converter to pdf  	<br>file converter and viewer<br><br><br><br>File Chameleon&#39;s user-friendly interface and powerful features make it an essential tool for anyone who needs to convert images to PDFs on their Android device. Whether you&#39;re converting files for personal or professional use, File Chameleon provides a fast and hassle-free way to get the job done. With its built-in PDF viewer, file operations, and history feature, File Chameleon is the ultimate app for managing your files and converting images to PDFs on Android.
+                <p class="widget-subtitle">Sapora Inc. • Android</p>
+                <p class="widget-description">Easily convert images to PDF with File Chameleon - fast and simple....</p>
+                <div class="widget-tags">
+                    <span class="widget-tag">App</span>
+                    <span class="widget-tag">Free</span>
                 </div>
             </div>
-        </div>
+        </article>
         
-        <div class="app-card" onclick="openModal('modal-3')">
-            <img class="app-icon" src="https://play-lh.googleusercontent.com/S3xHV_kM_5hA_bu8vJz-Bb_Tcn0hmBhrXizcvNgEAwvI979sK3Yjh38eqiwPuZLG88G1DK-IHk0zBtkqYWo4" alt="AniWall:- Anime wallpapers icon">
-            <div class="app-info">
-                <h3 class="app-title">AniWall:- Anime wallpapers</h3>
-                <span class="view-btn">View Details</span>
+        <article class="widget-card" onclick="window.location.href='apps/aniwall-anime-wallpapers.html'">
+            <div class="widget-cover">
+                <img src="https://play-lh.googleusercontent.com/s0vBBImaWgMYc0v3Fyc8ALxmMaCJCR2jroWqVqgsR2kefATd5ZHuJV1TKMELdkt2utTylbRYg8XD1qaseudh9rE" alt="AniWall:- Anime wallpapers cover" loading="lazy">
+                <span class="widget-badge">Personalization</span>
             </div>
-        </div>
-
-        <div id="modal-3" class="modal" onclick="closeModal(event, 'modal-3')">
-            <div class="modal-content" onclick="event.stopPropagation()">
-                <span class="close-btn" onclick="closeModal(event, 'modal-3', true)">&times;</span>
-                <div class="modal-header">
-                    <img class="modal-icon" src="https://play-lh.googleusercontent.com/S3xHV_kM_5hA_bu8vJz-Bb_Tcn0hmBhrXizcvNgEAwvI979sK3Yjh38eqiwPuZLG88G1DK-IHk0zBtkqYWo4" alt="AniWall:- Anime wallpapers icon">
-                    <div class="modal-title-group">
-                        <h2>AniWall:- Anime wallpapers</h2>
-                        <a class="install-link" href="https://play.google.com/store/apps/details?id=com.io.sapora.anime_wallpaper.aniwall&hl=en&gl=us" target="_blank" rel="noopener noreferrer">Install from Play Store</a>
-                    </div>
+            <div class="widget-content">
+                <div class="widget-title-row">
+                    <h3 class="widget-title">AniWall:- Anime wallpapers</h3>
+                    <span class="widget-arrow">↗</span>
                 </div>
-                <div class="modal-screenshots">
-                    <img loading="lazy" src="https://play-lh.googleusercontent.com/1ZrQNvCiy_WEMOxf1NJDI2-KargMo8m4izMEQqRllReKPN1d_JSheil4XH7wvHq_WAbdObyyKC9xoCI-EetDRA" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/aG1sVDXL3Yao_WUxexI14yjTq068LBF28JWiaVsJ5btTixpsZsMTGqLQRT4qoICaN-qFYS9MPFGEEVuFaHifv7s" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/HNn1LLnIoOCwwMKVOcWxoBoSd4oPPBgDklcI4JaJL78PZeeih-5yfA8VNPIptbxxUh45ter8sO-JwIFvU-wonQ" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/XwhmWPHjuix7CsLCIE2-BaUKND1piwXLPGo9XCSb587DLmEvXkPvZQULQi778C235xuUng7YFNzUkTsZMe9k1vM" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/Lf57HUthceX0bb5EQkvVluNwTkHstc4m6cyNWFC_bnBaeHk1pYA2Btp-HE43CayIl4HlTIa60CgbXOX-OWeO" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/7rdB0r6cqLoKBXQCUGCLIuLLhVaD8V3zd_cU7QxUoQSvW6bWkgkORwqrbRu2gVCkHik8B4GzUd1RkgJI4KMtpA" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/wENwcMVumd4oMEIxh3QKAKaHl5ntu_keEqmVJdpav32CTKgAS0Yr7eH8nurapQHummXB338Bui0jyIgvbesqJog" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/lKKL_fcUAKumtbUbjy_y6JseVSijzRfrio1SoZQtunmD-fPzZOAjN1dCiC6o2AjPM_jyHwCpODb7Luh-NH-2vAo" class="modal-screenshot" alt="screenshot">
-                </div>
-                <div class="modal-description">
-                    Aniwall is a free wallpaper app that contains wallpapers of your favourite animes.  It comes with a dozen hd cute anime wallpapers for you to choose from, based on your mood, with whom you are with and what manga or anime you&#39;re watching now. Best suited wallpapers for anime boy, girl, naruto, beautiful anime backgrounds HD 4K. Updated regularly! Pick your best wallpapers for your favorite anime title!<br><br>+100000 Anime Wallpaper have all wallpaper from all site anime popular. Have more anime person as anime boy, girl, cute baby wallpaper with fan art, background anime beautiful, with anime wall hd. Update daily anime images when have anime new.<br><br>List of features:-<br>* Search wallpaper by anime<br>* Search Wallpaper by category<br>* View all your previous wallpapers<br>* Mark the wallpapers as favourites<br><br>List of all anime wallpaper at our app:<br>- Manga Wallpaper<br>- Comic Wallpaper<br>- A Silent Voice Wallpaper.<br>- Food Wars Shokugeki no Soma Wallpaper.<br>- Fullmetal Alchemist Wallpaper.<br>- Gintama Wallpaper.<br>- Guilty Grown Wallpaper.<br>- Himouto! Umaru-chan Wallpaper.<br>- Holo wolf and spice Wallpaper.<br>- Hunter x Hunter Wallpaper.<br>- K project Wallpaper.<br>- KonoSuba Wallpaper.<br>- Kyoukai no kanata mirai Wallpaper.<br>- League of Legends Wallpaper.<br>- Love Live Wallpaper.<br>- Miku Wallpaper.<br>- Mirai nikki Wallpaper.<br>- My Hero Academia Wallpaper.<br>- Naruto Wallpaper.<br>- Neon Genesis Evangelion Wallpaper.<br>- Black Rock Shooter Wallpaper.<br>- Code Geass Lelouch of the Rebellion Wallpaper.<br>- K-ON Wallpaper.<br>- Kantai Collection Wallpaper.<br>- Puella Magi Madoka Magica Wallpaper.<br>- Your Name Wallpaper.<br>- Nisekoi Wallpaper.<br>- No Game No Life Wallpaper.<br>- Noragami Wallpaper.<br>- One Piece Wallpaper.<br>- One Punch Man Wallpaper.<br>- Overlord Wallpaper.<br>- Akame ga kill Wallpaper.<br>- Anohana Wallpaper.<br>- Another Wallpaper.<br>- Attack on titan Wallpaper.<br>- Avatar The Last Airbender Wallpaper.<br>- Berserk Wallpaper.<br>- Black Bullet Wallpaper.<br>- Bleach Wallpaper.<br>- Cardcaptor Sakura Anime Cute Girl Wallpaper.<br>- Charlotte Wallpaper.<br>- Chobits Wallpaper.<br>- Clannad Wallpaper.<br>- DARLING in the FRANXX Wallpaper.<br>- Day a live Wallpaper.<br>- Death Note Wallpaper.<br>- Doraemon Wallpaper.<br>- Dragon ball Wallpaper.<br>- Fairy Tail Wallpaper.<br>- Fate stay night Wallpaper.<br>- ReZERO -Starting Life in Another World Wallpaper.<br>- Rin okumura and yukio Wallpaper.<br>- Rosario + Vampire Wallpaper.<br>- RWBY Wallpaper.<br>- Sword Art Online Wallpaper.<br>- Tokyo Ghoul Wallpaper.<br>- Violet Evergarden Wallpaper.<br>- Vocaloid Wallpaper.<br>- Jojo&#39;s Bizarre Adventure wallpaper.<br>- Haikyuu wallpaper.<br>- Satsuriku no Tenshi wallpaper.<br>- boruto wallpaper.<br>- D.Gray-man wallpaper.<br>- Love and lies wallpaper.<br>- 3D Wallpaper.<br>- Anime Wallpaper Hd.<br>- Shakugan no shana Wallpaper.<br>- Shigatsu wa kimi no uso Wallpaper.<br>- Tasogare Otome × Amunejia Wallpaper.<br>- The Seven Deadly Sins Wallpaper.<br>- Toaru majutsu no Wallpaper.<br><br><br>DISCLAIMER:<br><br>This app is made by anime fans, and it is unofficial. The content in this app is not affiliated with, endorsed, sponsored, or specifically approved by any company. This app is mainly for entertainment and for all anime fans to enjoy these anime wallpapers. Support download anime picture with size large.
+                <p class="widget-subtitle">Sapora Inc. • Android</p>
+                <p class="widget-description">Aniwall  brings all the anime wallpaper in one app sorted by your beloved anime,...</p>
+                <div class="widget-tags">
+                    <span class="widget-tag">App</span>
+                    <span class="widget-tag">Free</span>
                 </div>
             </div>
-        </div>
+        </article>
         
-        <div class="app-card" onclick="openModal('modal-4')">
-            <img class="app-icon" src="https://play-lh.googleusercontent.com/RTdAFv6pnyRfHaRSle2JffNAjrZhJrNMIDMyGAAB88jVp-PWmhF0cBR5D8_9J0q3Vw8" alt="Lasso - Memo, Notes, Summary J icon">
-            <div class="app-info">
-                <h3 class="app-title">Lasso - Memo, Notes, Summary J</h3>
-                <span class="view-btn">View Details</span>
+        <article class="widget-card" onclick="window.location.href='apps/lasso-memo-notes-summary-j.html'">
+            <div class="widget-cover">
+                <img src="https://play-lh.googleusercontent.com/w6VvOqp_UVBsRCYQFtq5aipSYB4FAeqbYsuzwWCjLrpQonpsKPMZnzqjrXwZssa7690ZNxZfseeFV4xBIVA68Q" alt="Lasso - Memo, Notes, Summary J cover" loading="lazy">
+                <span class="widget-badge">Productivity</span>
             </div>
-        </div>
-
-        <div id="modal-4" class="modal" onclick="closeModal(event, 'modal-4')">
-            <div class="modal-content" onclick="event.stopPropagation()">
-                <span class="close-btn" onclick="closeModal(event, 'modal-4', true)">&times;</span>
-                <div class="modal-header">
-                    <img class="modal-icon" src="https://play-lh.googleusercontent.com/RTdAFv6pnyRfHaRSle2JffNAjrZhJrNMIDMyGAAB88jVp-PWmhF0cBR5D8_9J0q3Vw8" alt="Lasso - Memo, Notes, Summary J icon">
-                    <div class="modal-title-group">
-                        <h2>Lasso - Memo, Notes, Summary J</h2>
-                        <a class="install-link" href="https://play.google.com/store/apps/details?id=me.sapora.lasso&hl=en&gl=us" target="_blank" rel="noopener noreferrer">Install from Play Store</a>
-                    </div>
+            <div class="widget-content">
+                <div class="widget-title-row">
+                    <h3 class="widget-title">Lasso - Memo, Notes, Summary J</h3>
+                    <span class="widget-arrow">↗</span>
                 </div>
-                <div class="modal-screenshots">
-                    <img loading="lazy" src="https://play-lh.googleusercontent.com/RzCjZFl_qMuoWyD-fJbfpLec5py5gmxUKRv6r3lvL-QntEcTzPyPBoMldtXruBmfzRg" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/e2dU4LDng2egtcqX-PXntcRr2ogH2kQWVvdhAous50ZgjnfdMIuQZa-DjdAIiA4oLt9f" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/uIXFfLE-7Zk3uzsJakGvfOj5suAHVwj_y5TWV909hY7WUNGE2Oxtmv-wOcCUL0t0Gtw" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/zJFqGCzdJcTi-tSjfvwJrOxL4ODfR3LAwzVdVILbzwGHCqfAfxFnktTGd0DkBkp5ssrI" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/FfplU1E6nkMPu5y6PTjr5Ey66kYyJAz5bzP9khdK-_DFojCDXoFhTj4pPUsd52m1464" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/9hyBqzindLuxeG5F7OmgRy1aosY9U_uANjVcr6z7V8BHnI1QHBgyMyPrxq5KaD2s_Q" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/C3qNLyc28F4PXgt4IvPJSQNEzUhFfJUxonITkQy9T-9Vq6qWfwr1SQSoPwaC_NXBFlY" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/0fwJK7VGPaI-tffzeG64CzmENp-3Y0NWwsKWJNGZMY9jQTkp9TEOaVHNL_ds2QzyoNs" class="modal-screenshot" alt="screenshot">
-                </div>
-                <div class="modal-description">
-                    Lasso allows you to create, edit &amp; delete memos which will increase your productivity and helps you in organising your life.Keep track of your day so that you can manage your day.Create shopping list, take notes,create diary entry, plan a event, write articles or simply track your tasks to increase your productivity and priortise what matters to you.<br><br>It comes with 15+ languages so that you will feel right at the home.Minimal yet effective user interface allows you to focus on what matters to you.Within each entry, you can set a date so that you can plan your day efficiently.<br><br>We know that word limit can be a burden sometimes, thus, we did not place any word limit at all!!! Now you can even write a chapter without even caring about word limit.<br><br>•<b>beautiful simple and elegant interface </b><br>Lasso is a simple note taking app that priortise simplicity and ease of use over excessive features. Whether you want a shopping list,assignment summary , key points of lecture or you just have lots of things to remember Lasso is built for you.Minimal UI ensures that you focus only on the tasks not on unnecessary features. <br><br>•<b>Personalise your notes</b><br>Customise your memos by choosing different colors for different notes. Maybe red for diary entries<br>and blue for meeting notes, Sounds Great? Let&#39;s get you started then.<br><br>•<b>No word limit</b><br>At lasso, we believe that creativity can&#39;t be bounded. Hence, it allows you to write notes of any length which makes it perfect even for article writing, novel or simply a very long but memorable day<br><br>•<b>Edit your memos</b><br>We know that your plans can change, hence, your notes should change too. Instead of deleting your old ones, just edit them which makes it a lot more efficient<br><br>•<b>Feel right at home</b><br>Sapora tasks is available in 15+ languages that makes you feel right at home right from the beginning so that you can express yourself freely and focus on productivity and efficiency rather than the finding grammatical mistakes.<br><br><br>• Features<br>★ You can create, edit &amp; delete notes, minutes, journals<br>★ There is no word limit for entries because we know that creativity do not have any boundary.It makes this app perfect for article writing.<br>★ Personalise your memos by customising its background color.<br>★ Add or change date so that you can update your notes with time.<br>★ Available in 15+ languages <br><br>• Note:-<br>This app is active in development &amp; a community-driven effort. If you want to request a feature, email us at developers.sapora@gmail.com .
+                <p class="widget-subtitle">Sapora Inc. • Android</p>
+                <p class="widget-description">Create memos, notes, diary and organise your life &amp; increase productivity...</p>
+                <div class="widget-tags">
+                    <span class="widget-tag">App</span>
+                    <span class="widget-tag">Free</span>
                 </div>
             </div>
-        </div>
+        </article>
         
-        <div class="app-card" onclick="openModal('modal-5')">
-            <img class="app-icon" src="https://play-lh.googleusercontent.com/tpxL5WRY0kpKHmKiXCNbaY2d1YXTNHtMImTMx_22fnzAiKs4cKPIl9PlJEqiC_LjEw" alt="Sapora Tasks : ToDo List, Plan icon">
-            <div class="app-info">
-                <h3 class="app-title">Sapora Tasks : ToDo List, Plan</h3>
-                <span class="view-btn">View Details</span>
+        <article class="widget-card" onclick="window.location.href='apps/sapora-tasks-todo-list-plan.html'">
+            <div class="widget-cover">
+                <img src="https://play-lh.googleusercontent.com/L65j91KQhs-i4dOsfJP1RwbFKvRmtw6PQT9WeoSqSDHr9J1CdCdRRpmHg7qfx4VN24g7wanM0YXR-8D1yUiWgPU" alt="Sapora Tasks : ToDo List, Plan cover" loading="lazy">
+                <span class="widget-badge">Productivity</span>
             </div>
-        </div>
-
-        <div id="modal-5" class="modal" onclick="closeModal(event, 'modal-5')">
-            <div class="modal-content" onclick="event.stopPropagation()">
-                <span class="close-btn" onclick="closeModal(event, 'modal-5', true)">&times;</span>
-                <div class="modal-header">
-                    <img class="modal-icon" src="https://play-lh.googleusercontent.com/tpxL5WRY0kpKHmKiXCNbaY2d1YXTNHtMImTMx_22fnzAiKs4cKPIl9PlJEqiC_LjEw" alt="Sapora Tasks : ToDo List, Plan icon">
-                    <div class="modal-title-group">
-                        <h2>Sapora Tasks : ToDo List, Plan</h2>
-                        <a class="install-link" href="https://play.google.com/store/apps/details?id=me.sapora.todolist.tasks&hl=en&gl=us" target="_blank" rel="noopener noreferrer">Install from Play Store</a>
-                    </div>
+            <div class="widget-content">
+                <div class="widget-title-row">
+                    <h3 class="widget-title">Sapora Tasks : ToDo List, Plan</h3>
+                    <span class="widget-arrow">↗</span>
                 </div>
-                <div class="modal-screenshots">
-                    <img loading="lazy" src="https://play-lh.googleusercontent.com/lU6y9r56_R5uFGUwuyUm66NHCkANVpX7Hfw7oy5qS-Nj9lonWuBd8_U-HebGXJlw980" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/2ZCxzGhzkmZRWN00nRjBBcbWwrQn-DpxOlwifXS-HGuvU7VN_AZ-_9aK9em_9uX9MGmb" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/eJSi6w2KHqUazDhS4fbhnwFZ62kR-4CpnhuvaIEkdE5_3vXPxN8ON3k5Ey2sa-JXt-c" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/hMuNrWh39PZGa_5REHxvATkYFbel_6-u7ZCtBBl4HpWwpTD4uFHhd9u-BIVugEsL42k" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/3f7ci2jn1BdF80xk2SynZAq1EKw74Dh8IZq6W4pknvo5DWtvu9Vu5O530th1wPhAp2Q" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/Ijoa2eqqDOM9cRw27lfyQ4RBZCtuNfFdLdy_2Kh4_Sdd8Kq3CNd1M4PpL76SFNPFDg" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/fJmUk_4fxdD3FsoraYQXjXWCJkb__e7fvPoXx3KQJDZ0KTG5PqW833QcFa12aAOTaNs" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/TbGftZzQMb6tX1DVrb2Zn3hKVnLQnSpLqZ-5zOJ3CoMLvtnw8QPtvmuwASxfJ0rlljw" class="modal-screenshot" alt="screenshot">
-                </div>
-                <div class="modal-description">
-                    Plan your day using Sapora tasks by creating lists which will help you to plan your day,set your tasks and track your goals. It helps you stay organised and manage your day-to-day tasks. <br>Create shopping list, take notes, plan a event or simply track your tasks to increase your productivity and priortise what matters to you. It comes with 15+ languages so that you will feel right at the home.Minimal yet effective user interface allows you to create and delete list.Within each list you can set tasks or remove them so that you can even track milestones. <br>  <br>beautiful simple todo list &amp; task app<br>Sapora Tasks is a simple todo list app that priortise simplicity and ease of use. Whether you want a shopping list, grocery list or you just have lots of things to remember Tasks is built for <br>you.Minimal UI ensures that you focus only on the tasks not on unnecessary features. <br><br>Feel right at home<br>Sapora tasks is available in 15+ languages that makes you feel right at home.<br><br>• Features<br>★ Create &amp; delete lists<br>★ Sort lists according to dates.<br>★ Add or delete task to each list so that you can keep track of different milestones in that list.<br>★ Available in 15+ languages<br><br>• Note:-<br>This app is active in development &amp; a community-driven effort. If you want to request a feature, email us at developers.sapora@gmail.com .<br><br><br>•Languages Available:-<br>★ English<br>★ Española<br>★ हिन्दी<br>★ русский<br>★ Deutsche<br>★ Française<br>★ Italiana<br>★ 中文<br>★ Portuguesa<br>★ 日本語<br>★ 한국어<br>★ ਪੰਜਾਬੀ<br>★ தமிழ்<br>★ മലയാളം<br>★ বাংলা<br>★ ગુજરાતી
+                <p class="widget-subtitle">Sapora Inc. • Android</p>
+                <p class="widget-description">Create a todo list, create tasks and increase productivity...</p>
+                <div class="widget-tags">
+                    <span class="widget-tag">App</span>
+                    <span class="widget-tag">Free</span>
                 </div>
             </div>
-        </div>
+        </article>
         
-        <div class="app-card" onclick="openModal('modal-6')">
-            <img class="app-icon" src="https://play-lh.googleusercontent.com/Mlqo6pHDuGQELYx8bxDimoh6u_v-9CKZoH7tKwM4G-2RnRhO2rEW8WAT2v2VShDZJBDK" alt="Quotes-Inspiration quotes to s icon">
-            <div class="app-info">
-                <h3 class="app-title">Quotes-Inspiration quotes to s</h3>
-                <span class="view-btn">View Details</span>
+        <article class="widget-card" onclick="window.location.href='apps/quotes-inspiration-quotes-to-s.html'">
+            <div class="widget-cover">
+                <img src="https://play-lh.googleusercontent.com/JQh1oiw0vGmnE8gAMiURxkB9to6bC7S5tktxeE00tirUHm793fUjiaE6BAXIkNjvev_s-PtXvwPsI5ie4bLn" alt="Quotes-Inspiration quotes to s cover" loading="lazy">
+                <span class="widget-badge">Productivity</span>
             </div>
-        </div>
-
-        <div id="modal-6" class="modal" onclick="closeModal(event, 'modal-6')">
-            <div class="modal-content" onclick="event.stopPropagation()">
-                <span class="close-btn" onclick="closeModal(event, 'modal-6', true)">&times;</span>
-                <div class="modal-header">
-                    <img class="modal-icon" src="https://play-lh.googleusercontent.com/Mlqo6pHDuGQELYx8bxDimoh6u_v-9CKZoH7tKwM4G-2RnRhO2rEW8WAT2v2VShDZJBDK" alt="Quotes-Inspiration quotes to s icon">
-                    <div class="modal-title-group">
-                        <h2>Quotes-Inspiration quotes to s</h2>
-                        <a class="install-link" href="https://play.google.com/store/apps/details?id=io.saporainc.quotes&hl=en&gl=us" target="_blank" rel="noopener noreferrer">Install from Play Store</a>
-                    </div>
+            <div class="widget-content">
+                <div class="widget-title-row">
+                    <h3 class="widget-title">Quotes-Inspiration quotes to s</h3>
+                    <span class="widget-arrow">↗</span>
                 </div>
-                <div class="modal-screenshots">
-                    <img loading="lazy" src="https://play-lh.googleusercontent.com/Cl2lHk1z2zGKi34bVs1Pdqp29GKr6mTumg8VmjAe_RoQId5Gx6j6Vj84mirkBkG_tr8" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/2wHtL5S00VCjs8viHGjFkwlTZA06c75WMHuq86hczi1_VPGCtl7Yjmv5H_WnWreZqcs" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/vU0iv1WfnoxGLu-WcuruO4Fo7-XdQXFhaz_hqecpcJzl4VJE2TTIRuaq0FaKe64UQT8" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/lIs-fXh-jc_7iP8M31FcqsMMtUzHQF38TQFGfCmZO_OMey_kBIds_C60jUN71k4Bxic" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/__-XAHX1V4yR5sIVGYxlO9lQSLbS5WbFzqp2MzvGHC0YWFR-HWF65jPA1Ex7L-4uNDA" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/XxL_NW8Agi--V8NZ4s4-oWihcgDOYF-6REtAu3cEqlNsrHyHfJE9oMej_a1hXsHFsqde" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/UtrxWtqPKqPK0KyvhA2sQHBElgXFPo1mo_ylRC-jpg-YTesQ2573EA9dt29tPizSxG0" class="modal-screenshot" alt="screenshot"><img loading="lazy" src="https://play-lh.googleusercontent.com/AVcnbB_W9KlZW_bxwaTk733AzjAQoVYzwJySL23znxVyR8gDLQo7TlOymmxdW7C181EJ" class="modal-screenshot" alt="screenshot">
-                </div>
-                <div class="modal-description">
-                    Quotes is a application which inspires and motivates you by showing quotes from personalities you adore.<br><br>View quotes which matter to you whenever and wherever you want. It aspires you to achieve more in life, increase productivity &amp; live a happy &amp; satisfied life.Save your favourite quotes using bookmark 🏷️ so that you can read your favourite ones with a click!! Isn&#39;t awesome??😎😎<br><br>Quotes comes with following features:-<br>★ Explore quotes which inspire you using Pull -to- refresh .<br>★ Share your quotes across twitter, whatsapp reddit and linkedin and show the quotes you love to others.<br>★ Bookmark your favourite ones so you don&#39;t need to refresh every time to see your favourite quotes.<br>★ It works offline too which means you don&#39;t always need internet to inspire.<br>★ It is well under 5mb which means no load on your device making your go-to choice for inspirations.<br>★ Over 5000+ quotes ranging from motivation , inspiration to positivity , friendship , life , wisdom.<br>★ Minimal Ui which makes it easy for your eyes.<br><br>• Notes:-<br>We&#39;re always excited to hear from you! If you have any feedback, questions, or concerns, please email us at:<br><br>developers.sapora@gmail.com<br><br>Quotes is a beautiful gift, but they don’t always come wrapped in a shiny, red bow. Sometimes tragedy brings us wisdom. Sometimes joy does. Other times we stumble upon life-changing lessons when we least expect to.<br><br>No matter how they come to us, life’s lessons are invaluable and worth cherishing. Use them as a guide to live unapologetically, without limits.<br>If you’re ready to live your life to the very fullest,Quotes app is a great place to start.<br><br>Quotes provides you with only the best Life Lessons Quotes for you to further help you find more depth in the meaning of life. It is exactly what you need during soul-searching, just the right words and quotes on life that can really make you think more on life.<br><br>Learning meaningful life lessons quotes mean that we choose to be wiser every day.<br>Browse through the many motivational and inspirational life quotes on this app and be inspired today!<br><br>Categories in this app:<br><br>#1. Life Quotes<br>#2. Yourself Quotes<br>#3. Attitude Quotes<br>#4. Goal Quotes<br>#5. Action Quotes<br>#6. Confidence Quotes<br>#7. Hard work Quotes<br>#8. Failure Quotes<br>#9. Stay Strong Through Failures Quotes<br>#10. Positive Quotes<br>#11. Time Quotes<br>#12. Power Quotes<br>#13. Accuracy Quotes<br>#14. Change Quotes<br>#15. Hard Times Quotes<br>#16. Being Real Quotes<br>#17. Keep Trying Quotes<br>#18. Encouraging Quotes<br>#19. Inspiration Quotes<br>#20. Experience Quotes<br>#21. Business Quotes<br>#22. Sometimes Quotes<br>#23. Mistake Quotes<br>#24. Forgiveness Quotes<br>#25. Happiness Quotes<br>#26. People Quotes<br>#27. Fake People Quotes<br>#28. Give up Quotes<br>#29. Funny and Smile Quotes<br>#30. Present Future Past Quotes<br>#31. Appreciation Quotes<br>#32. Love Quotes<br>#33. Short Quotes<br>#34. Wisdom Quotes<br>#35. Fitness and Workout Quotes<br>#36. Proverbs Quotes<br><br>Amazing and inspiring lessons in quotes for you with a lot of life lessons quotes to inspire and motivate you whenever you need. This app is free to download and can be use offline.<br><br>Share this app on your Facebook, Instagram, Whatsapp, Twitter, or other social media. Be enjoy and have fun with your Quotes app here in the playstore.<br>Download Now and Hope you love this app.. So Don&#39;t Miss The Fun<br>#enjoyyourself<br><br>#Thank for choosing Quotes app
+                <p class="widget-subtitle">Sapora Inc. • Android</p>
+                <p class="widget-description">Quotes is a application for quotes which inspires, motivates you....</p>
+                <div class="widget-tags">
+                    <span class="widget-tag">App</span>
+                    <span class="widget-tag">Free</span>
                 </div>
             </div>
-        </div>
+        </article>
         
         </section>
     </main>
-    <script>
-        function openModal(id) {
-            const modal = document.getElementById(id);
-            if(modal) {
-                modal.style.display = 'flex';
-                document.body.style.overflow = 'hidden'; // prevent background scrolling
-            }
-        }
-        function closeModal(event, id, force) {
-            if(force || event.target.classList.contains('modal')) {
-                const modal = document.getElementById(id);
-                if(modal) {
-                    modal.style.display = 'none';
-                    document.body.style.overflow = 'auto';
-                }
-            }
-        }
-    </script>
 </body>
 </html>

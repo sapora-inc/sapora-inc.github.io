@@ -55,6 +55,4 @@ To check in your generated changes:
    ```
    *(Note: If your default branch is `master`, use `git push origin master` instead.)*
 
-## License
-
-ISC License
+node.build.js
