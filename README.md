@@ -18,7 +18,7 @@ The fetched data is then compiled into a responsive, modern HTML page (`index.ht
    ```bash
    npm install
    ```
-
+   
 2. **Generate the website (`index.html`):**
    ```bash
    node build.js

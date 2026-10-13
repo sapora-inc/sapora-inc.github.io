@@ -2,49 +2,67 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://sapora-inc.github.io/index.html</loc>
-        <lastmod>2026-07-05T07:02:00.102Z</lastmod>
+        <lastmod>2026-10-13T03:45:22.496Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
     <url>
-        <loc>https://sapora-inc.github.io/apps/komorebi-habit-tracker-goal.html</loc>
-        <lastmod>2026-07-05T07:02:00.102Z</lastmod>
+        <loc>https://sapora-inc.github.io/apps/drift-mile-endless-drift-road.html</loc>
+        <lastmod>2026-10-13T03:45:22.496Z</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://sapora-inc.github.io/apps/slab-snap-stack-tower-arcade.html</loc>
+        <lastmod>2026-10-13T03:45:22.496Z</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://sapora-inc.github.io/apps/nova-tap-slingshot-arcade.html</loc>
+        <lastmod>2026-10-13T03:45:22.496Z</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://sapora-inc.github.io/apps/habit-tracker-komorebi.html</loc>
+        <lastmod>2026-10-13T03:45:22.496Z</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://sapora-inc.github.io/apps/writeflow-focused-writing-app.html</loc>
-        <lastmod>2026-07-05T07:02:00.102Z</lastmod>
+        <lastmod>2026-10-13T03:45:22.496Z</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://sapora-inc.github.io/apps/file-chameleon-images-to-pdf.html</loc>
-        <lastmod>2026-07-05T07:02:00.102Z</lastmod>
+        <lastmod>2026-10-13T03:45:22.496Z</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://sapora-inc.github.io/apps/aniwall-anime-wallpapers.html</loc>
-        <lastmod>2026-07-05T07:02:00.102Z</lastmod>
+        <lastmod>2026-10-13T03:45:22.496Z</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://sapora-inc.github.io/apps/lasso-memo-notes-summary-j.html</loc>
-        <lastmod>2026-07-05T07:02:00.102Z</lastmod>
+        <lastmod>2026-10-13T03:45:22.496Z</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://sapora-inc.github.io/apps/sapora-tasks-todo-list-plan.html</loc>
-        <lastmod>2026-07-05T07:02:00.102Z</lastmod>
+        <lastmod>2026-10-13T03:45:22.496Z</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://sapora-inc.github.io/apps/quotes-inspiration-quotes-to-s.html</loc>
-        <lastmod>2026-07-05T07:02:00.102Z</lastmod>
+        <lastmod>2026-10-13T03:45:22.496Z</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
